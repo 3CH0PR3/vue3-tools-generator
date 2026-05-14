@@ -1,0 +1,122 @@
+{
+  "name": "vue3-composition-generator",
+  "displayName": "Vue 3 Composition API Generator",
+  "description": "🚀 Instantly generate Vue 3 components, composables, stores (Pinia), services, and complete features with modern Composition API patterns",
+  "version": "1.0.0",
+  "publisher": "andres-hernandez",
+  "author": {
+    "name": "Andres Hernandez",
+    "url": "https://thenvzla.com"
+  },
+  "icon": "public/img/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/3CH0PR3/vue3-composition-generator"
+  },
+  "bugs": {
+    "url": "https://github.com/3CH0PR3/vue3-composition-generator/issues"
+  },
+  "homepage": "https://thenvzla.com",
+  "keywords": [
+    "vue",
+    "vue3",
+    "composition api",
+    "generator",
+    "scaffold",
+    "pinia",
+    "composables",
+    "typescript",
+    "productivity",
+    "boilerplate"
+  ],
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Snippets",
+    "Programming Languages",
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./src/extension.js",
+
+  "contributes": {
+    "commands": [
+      {
+        "command": "vue3gen.generateComponent",
+        "title": "Generate Component"
+      },
+      {
+        "command": "vue3gen.generateFeature",
+        "title": "Generate Feature"
+      },
+      {
+        "command": "vue3gen.generateRoute",
+        "title": "Generate Route"
+      },
+      {
+        "command": "vue3gen.generateStore",
+        "title": "Generate Store"
+      },
+      {
+        "command": "vue3gen.generateService",
+        "title": "Generate Service"
+      },
+      {
+        "command": "vue3gen.generateComposable",
+        "title": "Generate Composable"
+      },
+      {
+        "command": "vue3gen.generateView",
+        "title": "Generate View"
+      }
+    ],
+
+    "submenus": [
+      {
+        "id": "vue3gen.submenu",
+        "label": "Vue Tools"
+      }
+    ],
+
+    "menus": {
+      "explorer/context": [
+        {
+          "submenu": "vue3gen.submenu",
+          "group": "navigation",
+          "when": "explorerResourceIsFolder"
+        }
+      ],
+      "vue3gen.submenu": [
+        {
+          "command": "vue3gen.generateComponent",
+          "group": "1"
+        },
+        {
+          "command": "vue3gen.generateFeature",
+          "group": "2"
+        },
+        {
+          "command": "vue3gen.generateRoute",
+          "group": "3"
+        },
+        {
+          "command": "vue3gen.generateStore",
+          "group": "4"
+        },
+        {
+          "command": "vue3gen.generateService",
+          "group": "5"
+        },
+        {
+          "command": "vue3gen.generateComposable",
+          "group": "6"
+        },
+        {
+          "command": "vue3gen.generateView",
+          "group": "7"
+        }
+      ]
+    }
+  }
+}

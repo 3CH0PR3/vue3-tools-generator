@@ -1,0 +1,12 @@
+node_modules
+.vscode-test/
+*.vsix
+.DS_Store
+*.log
+.vscode-test.*
+.prettierrc
+.editorconfig
+out/
+dist/
+docs/
+doc/**
